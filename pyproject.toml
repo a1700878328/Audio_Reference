@@ -4,6 +4,14 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
 dependencies = [
+    "audio-separator>=0.44.1",
+    "librosa>=0.11.0",
+    "loguru>=0.7.3",
+    "noisereduce>=3.0.3",
     "openai>=2.32.0",
     "python-dotenv>=1.2.2",
+    "silero-vad>=6.2.1",
+    "soundfile>=0.13.1",
+    "torchaudio<2.9",
+    "typer[all]>=0.24.2",
 ]
